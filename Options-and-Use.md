@@ -92,7 +92,7 @@ To establish the GLVis server, open a new terminal and start the GLVis applicati
 ```
 glvis
 ```
-By default, the server is established on [port 19916](https://github.com/glvis/glvis/blob/master/glvis.cpp#L35), but this can be changed with the "`-p`" option.
+By default, the server is established on [port 19916](https://github.com/glvis/glvis/blob/master/glvis.cpp#L1007), but this can be changed with the "`-p`" option.
 
 On lagacy Mac machines with OS X Leopard, the server needs to be started with
 ```
