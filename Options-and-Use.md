@@ -92,7 +92,7 @@ To establish the GLVis server, open a new terminal and start the GLVis applicati
 ```
 glvis
 ```
-By default, the server is established on [port 19916](https://github.com/glvis/glvis/blob/master/glvis.cpp#35), but this can be changed with the "`-p`" option.
+By default, the server is established on [port 19916](https://github.com/glvis/glvis/blob/master/glvis.cpp#L35), but this can be changed with the "`-p`" option.
 
 On lagacy Mac machines with OS X Leopard, the server needs to be started with
 ```
@@ -100,7 +100,7 @@ glvis -mac
 ```
 This is due to the fact that Mac OS X returns an error when [fork() is called without an immediate exec()](http://developer.apple.com/library/mac/#technotes/tn2083/_index.html#//apple_ref/doc/uid/DTS10003794-CH1-SUBSUBSECTION66). *Note that this option is not necessary on newer versions of OS X.*
 
-A side effect of the "`-mac`" option is that all socket streams will be saved in incrementally named files "`glvis-saved.0001`", "`glvis-saved.0002`", and so on. These socket files consist of a [data type identifier](https://github.com/glvis/glvis/blob/master/glvis.cpp#104) followed by a mesh and a finite element function. For example:
+A side effect of the "`-mac`" option is that all socket streams will be saved in incrementally named files "`glvis-saved.0001`", "`glvis-saved.0002`", and so on. These socket files consist of a [data type identifier](https://github.com/glvis/glvis/blob/master/glvis.cpp#L104) followed by a mesh and a finite element function. For example:
 ```
 fem2d_gf_data
 
@@ -340,7 +340,7 @@ solution quad.vtk quad-vec.gf
    solution quad.vtk quad-vec.gf screenshot quad-vec.10.png
 }
 ```
-The "`#`" lines above indicate comments, while the braces separate the different sequences of commands that are executed together. GLVis will pause between these execution blocks, waiting for the user to press the space bar in order to continue. The "`solution`" command above updates the mesh and the finite element function plotted, without changing any other visualization parameters, while "`screenshot`" uses [xwd](http://www.xfree86.org/current/xwd.1.html) or the [TIFF library](http://www.libtiff.org/) together with [ImageMagick's convert utility](http://www.imagemagick.org/script/convert.php) to save a picture in the specified format. There are a number of additional script commands available, the complete list of which can be found (and extended) by examining the [glvis.cpp source code](https://github.com/glvis/glvis/blob/master/glvis.cpp#563).
+The "`#`" lines above indicate comments, while the braces separate the different sequences of commands that are executed together. GLVis will pause between these execution blocks, waiting for the user to press the space bar in order to continue. The "`solution`" command above updates the mesh and the finite element function plotted, without changing any other visualization parameters, while "`screenshot`" uses [xwd](http://www.xfree86.org/current/xwd.1.html) or the [TIFF library](http://www.libtiff.org/) together with [ImageMagick's convert utility](http://www.imagemagick.org/script/convert.php) to save a picture in the specified format. There are a number of additional script commands available, the complete list of which can be found (and extended) by examining the [glvis.cpp source code](https://github.com/glvis/glvis/blob/master/glvis.cpp#L563).
 
 Executing
 ```
