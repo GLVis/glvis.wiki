@@ -4,7 +4,7 @@ A simple tutorial how to visualize NURBS meshes and solutions with GLVis.
 
 ## Details
 
-GLVis provides full support for meshes and discretization spaces based on Non-uniform Rational B-Splines (NURBS). These are treated similarly to general [curvilinear meshes](https://github.com/glvis/glvis/wiki/Curvilinear-VTK-Meshes) where the NURBS nodes are specified as a grid function at the end of the mesh file.
+GLVis provides full support for meshes and discretization spaces based on Non-uniform Rational B-Splines (NURBS). These are treated similarly to general [curvilinear meshes](https://github.com/glvis/glvis/wiki/VTK) where the NURBS nodes are specified as a grid function at the end of the mesh file.
 
 For example, here is a simple quadratic NURBS mesh for a square domain with a (perfectly) circular hole in the middle. (The exact representation of conical sections is a major advantage of the NURBS approach over high-order finite elements.)
 ```
