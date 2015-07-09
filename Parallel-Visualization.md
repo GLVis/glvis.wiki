@@ -17,9 +17,9 @@ parallel format just adds a prefix specifying the total number of processors and
 ```
 parallel <num_proc> <myid>
 ```
-An example of this can be found [here](http://code.google.com/p/mfem/source/browse/examples/ex1p.cpp#200).
+An example of this can be found [here](https://github.com/mfem/mfem/blob/master/examples/ex1p.cpp#L200).
 
-To illustrate the parallel visualization capabilities of GLVis, suppose that we have solves a simple Poisson problem on a 2x2 square grid using 2 processors. The processor mesh files generated, e.g. by [MFEM's Parallel Example 1](http://code.google.com/p/mfem/source/browse/examples/ex1p.cpp), are "`mesh.000000`":
+To illustrate the parallel visualization capabilities of GLVis, suppose that we have solves a simple Poisson problem on a 2x2 square grid using 2 processors. The processor mesh files generated, e.g. by [MFEM's Parallel Example 1](https://github.com/mfem/mfem/blob/master/examples/ex1p.cpp), are "`mesh.000000`":
 ```
 MFEM mesh v1.0
 
